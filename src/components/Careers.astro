@@ -1,0 +1,138 @@
+---
+---
+<section class="section careers-section" id="carreras">
+  <div class="careers-header">
+    <div class="section-label" style="justify-content: center;">06 — Carreras</div>
+    <div class="section-title">Únete al equipo que está <span class="accent-text">transformando</span><br>la contabilidad en Perú</div>
+    <p class="section-subtitle">Buscamos personas apasionadas por la tecnología y las finanzas. Trabajo remoto, crecimiento real y propósito.</p>
+  </div>
+
+  <div class="career-list">
+    <div class="career-item fade-in">
+      <div class="career-info">
+        <h4>Contador(a) Senior — Outsourcing</h4>
+        <div class="career-tags">
+          <span class="career-tag">Tiempo completo</span>
+          <span class="career-tag remote">Remoto</span>
+        </div>
+      </div>
+      <span class="career-arrow">→</span>
+    </div>
+    <div class="career-item fade-in">
+      <div class="career-info">
+        <h4>Abogado(a) Empresarial Junior</h4>
+        <div class="career-tags">
+          <span class="career-tag">Tiempo completo</span>
+          <span class="career-tag">Lima</span>
+        </div>
+      </div>
+      <span class="career-arrow">→</span>
+    </div>
+    <div class="career-item fade-in">
+      <div class="career-info">
+        <h4>Ingeniero(a) de Automatización Contable</h4>
+        <div class="career-tags">
+          <span class="career-tag">Tiempo completo</span>
+          <span class="career-tag remote">Remoto</span>
+        </div>
+      </div>
+      <span class="career-arrow">→</span>
+    </div>
+    <div class="career-item fade-in">
+      <div class="career-info">
+        <h4>Ejecutivo(a) Comercial — PYMEs</h4>
+        <div class="career-tags">
+          <span class="career-tag">Tiempo completo</span>
+          <span class="career-tag">Lima / Arequipa</span>
+        </div>
+      </div>
+      <span class="career-arrow">→</span>
+    </div>
+    <div class="career-item fade-in">
+      <div class="career-info">
+        <h4>Content Manager — Blog & Recursos</h4>
+        <div class="career-tags">
+          <span class="career-tag">Part-time</span>
+          <span class="career-tag remote">Remoto</span>
+        </div>
+      </div>
+      <span class="career-arrow">→</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.accent-text {
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.careers-section { position: relative; }
+
+.careers-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.careers-header .section-subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.career-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.career-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.4rem 1.8rem;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.career-item:hover {
+  border-color: rgba(255,105,0,0.3);
+  background: var(--bg-card-hover);
+  transform: translateX(5px);
+}
+
+.career-info h4 { font-size: 1rem; font-weight: 600; margin-bottom: 0.3rem; }
+
+.career-tags { display: flex; gap: 0.5rem; }
+
+.career-tag {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  background: rgba(255,105,0,0.1);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.career-tag.remote {
+  background: rgba(52,211,153,0.1);
+  color: var(--success);
+}
+
+.career-arrow {
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.career-item:hover .career-arrow {
+  color: var(--accent);
+  transform: translateX(4px);
+}
+</style>

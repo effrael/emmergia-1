@@ -1,0 +1,155 @@
+---
+---
+<section class="section why-section">
+  <div class="why-grid">
+    <div class="why-left">
+      <div class="section-label">02 — ¿Por qué EMMERGIA?</div>
+      <div class="section-title">No somos un estudio contable más.</div>
+      <p class="section-subtitle" style="margin-bottom: 1.5rem;">Somos el partner estratégico que tu PYME necesita para dejar de apagar incendios y empezar a construir un negocio escalable, ordenado y rentable.</p>
+      <div class="stat-row">
+        <div class="stat-item">
+          <div class="stat-number">69%</div>
+          <div class="stat-desc">de PYMEs peruanas no usan herramientas digitales contables</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">S/ 12K</div>
+          <div class="stat-desc">multa promedio por errores en declaraciones a SUNAT</div>
+        </div>
+      </div>
+    </div>
+    <div class="why-features">
+      <div class="why-feature fade-in">
+        <div class="why-feature-header">
+          <div class="why-feature-icon">🎯</div>
+          <h4>Enfoque 100% PYME</h4>
+        </div>
+        <p>Entendemos los desafíos reales de las pequeñas y medianas empresas peruanas. Nuestros planes se adaptan a tu volumen de operaciones y presupuesto.</p>
+      </div>
+      <div class="why-feature fade-in">
+        <div class="why-feature-header">
+          <div class="why-feature-icon">🤖</div>
+          <h4>Tecnología + Experiencia humana</h4>
+        </div>
+        <p>Combinamos automatización inteligente con contadores y abogados certificados. La IA optimiza; los expertos supervisan y asesoran.</p>
+      </div>
+      <div class="why-feature fade-in">
+        <div class="why-feature-header">
+          <div class="why-feature-icon">🛡️</div>
+          <h4>Cero multas, cero sorpresas</h4>
+        </div>
+        <p>Monitoreamos tu buzón electrónico SUNAT y SUNAFIL. Respondemos cartas inductivas, órdenes de pago y fiscalizaciones antes de que se conviertan en problemas.</p>
+      </div>
+      <div class="why-feature fade-in">
+        <div class="why-feature-header">
+          <div class="why-feature-icon">📱</div>
+          <h4>Dashboard en tiempo real</h4>
+        </div>
+        <p>Accede a tus estados financieros, obligaciones tributarias y métricas clave desde cualquier dispositivo. Tu empresa, en la palma de tu mano.</p>
+      </div>
+      <div class="why-feature fade-in">
+        <div class="why-feature-header">
+          <div class="why-feature-icon">💬</div>
+          <h4>Comunicación directa por WhatsApp</h4>
+        </div>
+        <p>Tu contador asignado está a un mensaje de distancia. Sin llamadas a centrales, sin esperas. Respuestas claras en menos de 2 horas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why-section { position: relative; }
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.why-left {
+  position: sticky;
+  top: 120px;
+}
+
+.stat-row {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat-item { flex: 1; }
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-top: 0.3rem;
+}
+
+.why-features {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.why-feature {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.8rem;
+  transition: all 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+.why-feature:hover {
+  border-color: rgba(255,105,0,0.3);
+  background: var(--bg-card-hover);
+}
+
+.why-feature-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.why-feature-icon {
+  width: 40px; height: 40px;
+  border-radius: 8px;
+  background: rgba(255,105,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.why-feature h4 { font-size: 1rem; font-weight: 600; }
+
+.why-feature p {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  padding-left: 3.2rem;
+}
+
+@media (max-width: 1024px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .why-left { position: static; }
+}
+
+@media (max-width: 768px) {
+  .stat-row { flex-direction: column; gap: 1rem; }
+}
+</style>

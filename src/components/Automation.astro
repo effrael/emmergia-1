@@ -1,0 +1,178 @@
+---
+---
+<section class="auto-section">
+  <div class="section">
+    <div class="section-label">03 — Automatización inteligente</div>
+    <div class="section-title">De Excel y caos <span class="accent-text">a flujo automatizado</span></div>
+    <p class="section-subtitle">Transformamos el proceso contable de tu empresa. Mira cómo funciona el cambio.</p>
+
+    <div class="auto-visual fade-in">
+      <div class="auto-flow">
+        <div class="auto-node">
+          <div class="auto-node-icon">📄</div>
+          <div class="auto-node-label">Facturas y Boletas</div>
+          <div class="auto-node-sub">Emitidas y recibidas</div>
+        </div>
+        <div class="auto-arrow">→</div>
+        <div class="auto-node">
+          <div class="auto-node-icon">🤖</div>
+          <div class="auto-node-label">Motor EMMERGIA</div>
+          <div class="auto-node-sub">IA + Reglas contables</div>
+        </div>
+        <div class="auto-arrow">→</div>
+        <div class="auto-node">
+          <div class="auto-node-icon">📊</div>
+          <div class="auto-node-label">Registros & Libros</div>
+          <div class="auto-node-sub">PLE, SIRE, Mayor</div>
+        </div>
+        <div class="auto-arrow">→</div>
+        <div class="auto-node">
+          <div class="auto-node-icon">✅</div>
+          <div class="auto-node-label">Declaración SUNAT</div>
+          <div class="auto-node-sub">PDT 621, PLAME</div>
+        </div>
+      </div>
+
+      <div class="auto-benefits">
+        <div class="auto-benefit">
+          <div class="auto-benefit-number">-80%</div>
+          <div class="auto-benefit-text">Tiempo en registro manual</div>
+        </div>
+        <div class="auto-benefit">
+          <div class="auto-benefit-number">0</div>
+          <div class="auto-benefit-text">Errores de digitación</div>
+        </div>
+        <div class="auto-benefit">
+          <div class="auto-benefit-number">24/7</div>
+          <div class="auto-benefit-text">Acceso a tu información</div>
+        </div>
+        <div class="auto-benefit">
+          <div class="auto-benefit-number">3x</div>
+          <div class="auto-benefit-text">Más rápido que métodos tradicionales</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.accent-text {
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.auto-section {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.auto-visual {
+  margin-top: 3rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.auto-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+.auto-node {
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  min-width: 160px;
+  transition: all 0.4s;
+}
+
+.auto-node:hover {
+  border-color: var(--accent);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,105,0,0.1);
+}
+
+.auto-node-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+
+.auto-node-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.auto-node-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.auto-arrow {
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.4rem;
+  padding: 0 1rem;
+  animation: arrowPulse 1.5s infinite;
+}
+
+@keyframes arrowPulse {
+  0%, 100% { opacity: 1; transform: translateX(0); }
+  50% { opacity: 0.4; transform: translateX(4px); }
+}
+
+.auto-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.auto-benefit {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 12px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  transition: all 0.3s;
+}
+
+.auto-benefit:hover { border-color: var(--accent); }
+
+.auto-benefit-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.auto-benefit-text {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 1024px) {
+  .auto-benefits { grid-template-columns: repeat(2, 1fr); }
+  .auto-flow { flex-direction: column; }
+  .auto-arrow { transform: rotate(90deg); }
+}
+
+@media (max-width: 768px) {
+  .auto-benefits { grid-template-columns: 1fr 1fr; }
+}
+</style>

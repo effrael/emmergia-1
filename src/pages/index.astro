@@ -1,0 +1,97 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Marquee from '../components/Marquee.astro';
+import Services from '../components/Services.astro';
+import Why from '../components/Why.astro';
+import Automation from '../components/Automation.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Resources from '../components/Resources.astro';
+import Careers from '../components/Careers.astro';
+import CTA from '../components/CTA.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <Nav />
+  <Hero />
+  <Marquee />
+  <Services />
+  <Why />
+  <Automation />
+  <Testimonials />
+  <Resources />
+  <Careers />
+  <CTA />
+  <Footer />
+</Layout>
+
+<script>
+  document.getElementById('mobileToggle')?.addEventListener('click', () => {
+    document.getElementById('navLinks')?.classList.toggle('active');
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks')?.classList.remove('active');
+    });
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), index * 100);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (!nav) return;
+    if (window.scrollY > 100) {
+      nav.style.padding = '0.8rem 3rem';
+      nav.style.borderBottomColor = 'rgba(255,105,0,0.12)';
+    } else {
+      nav.style.padding = '1.2rem 3rem';
+      nav.style.borderBottomColor = 'rgba(255,105,0,0.08)';
+    }
+  });
+
+  const metricObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target as HTMLElement;
+        const target = el.textContent || '';
+        const numMatch = target.match(/[\d.]+/);
+        if (numMatch) {
+          const finalNum = parseFloat(numMatch[0]);
+          const prefix = target.substring(0, target.indexOf(numMatch[0]));
+          const suffix = target.substring(target.indexOf(numMatch[0]) + numMatch[0].length);
+          const duration = 1500;
+          const start = performance.now();
+          const animate = (now: number) => {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = finalNum * eased;
+            el.textContent = Number.isInteger(finalNum)
+              ? prefix + Math.round(current) + suffix
+              : prefix + current.toFixed(1) + suffix;
+            if (progress < 1) requestAnimationFrame(animate);
+            else el.textContent = target;
+          };
+          requestAnimationFrame(animate);
+        }
+        metricObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.metric-number, .auto-benefit-number, .stat-number').forEach(el => {
+    metricObserver.observe(el);
+  });
+</script>

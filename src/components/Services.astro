@@ -1,0 +1,191 @@
+---
+---
+<section class="services-section" id="contabilidad">
+  <div class="section">
+    <div class="section-label">01 — Nuestros servicios</div>
+    <div class="section-title">Tres pilares. Un solo objetivo:<br><span class="accent-text">tu tranquilidad.</span></div>
+    <p class="section-subtitle">Cada servicio está diseñado para resolver los problemas reales de las PYMEs peruanas — desde cumplir con SUNAT hasta automatizar procesos que te roban tiempo.</p>
+
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <span class="card-number">01</span>
+        <div class="service-icon contabilidad">📊</div>
+        <h3>Contabilidad</h3>
+        <p>Outsourcing contable integral que va más allá de los números. Transformamos tu información financiera en decisiones estratégicas.</p>
+        <ul class="service-features">
+          <li>Registro y control de operaciones contables</li>
+          <li>Declaraciones mensuales IGV / IR ante SUNAT</li>
+          <li>Libros Electrónicos PLE y SIRE</li>
+          <li>Planillas, PLAME y AFP Net</li>
+          <li>Estados financieros y reportes gerenciales</li>
+          <li>Asesoría en regímenes tributarios (RUS, RER, RMT, General)</li>
+        </ul>
+        <a href="#contacto" class="service-link">Solicitar cotización →</a>
+      </div>
+
+      <div class="service-card fade-in" id="legal">
+        <span class="card-number">02</span>
+        <div class="service-icon legal">⚖️</div>
+        <h3>Legal</h3>
+        <p>Asesoría legal empresarial para que formalices, protejas y escales tu negocio con respaldo jurídico sólido.</p>
+        <ul class="service-features">
+          <li>Constitución de empresas (SAC, SRL, EIRL)</li>
+          <li>Inscripción en SUNARP y obtención de RUC</li>
+          <li>Contratos laborales y comerciales</li>
+          <li>Defensa ante fiscalizaciones de SUNAT y SUNAFIL</li>
+          <li>Modificación de estatutos y poderes</li>
+          <li>Asesoría en propiedad intelectual y marcas</li>
+        </ul>
+        <a href="#contacto" class="service-link">Consulta gratuita →</a>
+      </div>
+
+      <div class="service-card fade-in" id="automatizaciones">
+        <span class="card-number">03</span>
+        <div class="service-icon auto">⚡</div>
+        <h3>Automatización</h3>
+        <p>Eliminamos los procesos manuales que paralizan a tu equipo contable. Tecnología e IA aplicada a la gestión financiera de tu empresa.</p>
+        <ul class="service-features">
+          <li>Automatización de facturación electrónica</li>
+          <li>Conciliación bancaria automática</li>
+          <li>Integración de sistemas ERP contables</li>
+          <li>Dashboards financieros en tiempo real</li>
+          <li>Flujos de aprobación y control de gastos</li>
+          <li>Migración a contabilidad en la nube</li>
+        </ul>
+        <a href="#contacto" class="service-link">Diagnóstico tecnológico →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.accent-text {
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.services-section {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255,105,0,0.4);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 40px rgba(255,105,0,0.06);
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,105,0,0.03), rgba(251,44,54,0.03));
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.service-card:hover::after { opacity: 1; }
+
+.service-icon {
+  width: 56px; height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-icon.contabilidad { background: rgba(255,105,0,0.12); }
+.service-icon.legal { background: rgba(251,44,54,0.12); }
+.service-icon.auto { background: rgba(255,105,0,0.08); }
+
+.service-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.service-card p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.service-features {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.service-features li {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  padding: 0.4rem 0;
+  padding-left: 1.3rem;
+  position: relative;
+}
+
+.service-features li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: gap 0.3s;
+}
+
+.service-link:hover { gap: 0.8rem; }
+
+.card-number {
+  position: absolute;
+  top: 1.5rem; right: 1.5rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  opacity: 0.04;
+  line-height: 1;
+}
+
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: 1fr; }
+}
+</style>

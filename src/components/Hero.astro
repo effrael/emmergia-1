@@ -1,0 +1,242 @@
+---
+---
+<section class="hero" id="inicio">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-tag"><span class="dot"></span> Servicios empresariales para PYMEs en Perú</div>
+      <h1>Tu negocio crece.<br>Tu contabilidad <em>emerge</em>.</h1>
+      <p class="hero-subtitle">Combinamos contabilidad estratégica, asesoría legal y automatización inteligente para que las PYMEs peruanas dejen de sobrevivir y empiecen a escalar.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Agenda tu diagnóstico gratuito →</a>
+        <a href="#contabilidad" class="btn-secondary">Conoce nuestros servicios</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric-card">
+        <div class="metric-number">+500</div>
+        <div class="metric-label">PYMEs confían en nosotros en todo el Perú</div>
+        <div class="metric-bar"><div class="metric-bar-fill" style="width: 92%;"></div></div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">98.7%</div>
+        <div class="metric-label">Declaraciones presentadas a SUNAT sin observaciones</div>
+        <div class="metric-bar"><div class="metric-bar-fill" style="width: 98%;"></div></div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">40hrs</div>
+        <div class="metric-label">Promedio de horas ahorradas por cliente al mes</div>
+        <div class="metric-bar"><div class="metric-bar-fill" style="width: 75%;"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 8rem 3rem 4rem;
+  overflow: hidden;
+}
+
+.hero-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,105,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,105,0,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black, transparent);
+}
+
+.hero-glow {
+  position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.15;
+  animation: floatGlow 8s ease-in-out infinite;
+}
+
+.hero-glow-1 {
+  top: -100px; right: 10%;
+  background: radial-gradient(circle, var(--accent), var(--secondary));
+}
+
+.hero-glow-2 {
+  bottom: -200px; left: -100px;
+  background: var(--secondary);
+  opacity: 0.08;
+  animation-delay: -4s;
+}
+
+@keyframes floatGlow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -20px) scale(1.1); }
+}
+
+.hero-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: rgba(255,105,0,0.1);
+  border: 1px solid rgba(255,105,0,0.2);
+  padding: 0.4rem 1rem;
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.8s ease;
+}
+
+.hero-tag .dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.08;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.8s ease 0.1s backwards;
+}
+
+.hero h1 em {
+  font-style: italic;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 520px;
+  margin-bottom: 2.5rem;
+  animation: fadeInUp 0.8s ease 0.2s backwards;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  animation: fadeInUp 0.8s ease 0.3s backwards;
+}
+
+.hero-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeInUp 0.8s ease 0.4s backwards;
+}
+
+.metric-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.8rem 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s;
+}
+
+.metric-card:hover {
+  border-color: rgba(255,105,0,0.3);
+  transform: translateX(-5px);
+  background: var(--bg-card-hover);
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  background: linear-gradient(180deg, var(--accent), var(--secondary));
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.metric-card:hover::before { opacity: 1; }
+
+.metric-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.4rem;
+  font-weight: 500;
+}
+
+.metric-bar {
+  margin-top: 0.8rem;
+  height: 3px;
+  background: var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.metric-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--accent), var(--secondary));
+  animation: fillBar 2s ease forwards;
+  transform-origin: left;
+}
+
+@keyframes fillBar {
+  from { width: 0 !important; }
+}
+
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-metrics { flex-direction: row; flex-wrap: wrap; }
+  .metric-card { flex: 1; min-width: 200px; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 7rem 1.5rem 3rem; }
+  .hero-metrics { flex-direction: column; }
+  .metric-card { min-width: auto; }
+}
+</style>

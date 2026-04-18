@@ -1,0 +1,63 @@
+---
+---
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="sep"></span> SUNAT Compliance</div>
+    <div class="marquee-item"><span class="sep"></span> Outsourcing Contable</div>
+    <div class="marquee-item"><span class="sep"></span> Planillas & PLAME</div>
+    <div class="marquee-item"><span class="sep"></span> Constitución de Empresas</div>
+    <div class="marquee-item"><span class="sep"></span> Libros Electrónicos</div>
+    <div class="marquee-item"><span class="sep"></span> Régimen MYPE Tributario</div>
+    <div class="marquee-item"><span class="sep"></span> Automatización con IA</div>
+    <div class="marquee-item"><span class="sep"></span> Facturación Electrónica</div>
+    <div class="marquee-item"><span class="sep"></span> SUNAT Compliance</div>
+    <div class="marquee-item"><span class="sep"></span> Outsourcing Contable</div>
+    <div class="marquee-item"><span class="sep"></span> Planillas & PLAME</div>
+    <div class="marquee-item"><span class="sep"></span> Constitución de Empresas</div>
+    <div class="marquee-item"><span class="sep"></span> Libros Electrónicos</div>
+    <div class="marquee-item"><span class="sep"></span> Régimen MYPE Tributario</div>
+    <div class="marquee-item"><span class="sep"></span> Automatización con IA</div>
+    <div class="marquee-item"><span class="sep"></span> Facturación Electrónica</div>
+  </div>
+</div>
+
+<style>
+.marquee-section {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.marquee-track {
+  display: flex;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0 2.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.marquee-item .sep {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.6;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+</style>
